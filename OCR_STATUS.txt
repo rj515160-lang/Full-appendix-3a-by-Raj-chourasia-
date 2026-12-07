@@ -1,0 +1,12 @@
+OCR STATUS — UPDATED SOURCE ARCHIVE
+
+All five original PDFs are included. OCR page-wise and combined text is included for the four scanned PDFs.
+
+5_6219613145736944051.pdf: 10/10 pages OCR text available.
+Appendix3 Exam 2024 Final 4 Question Papers.pdf: 202/202 pages OCR text available.
+BAHRI'S MCQ (1)_11zon.pdf: 248/248 pages OCR text available.
+CTARA ENGLISH OBJECTIVE_compressed_compressed_20mb.pdf: 666/681 pages have usable OCR text.
+
+CTARA pages with missing/very short OCR (verify in original PDF): 2, 75, 116, 199, 273, 388, 469, 520, 551, 571, 590, 631, 650, 668, 669.
+
+OCR is machine-generated and may contain recognition errors. Some page layouts, tables, and answer markings may not be captured accurately. The website question bank is not yet exhaustive across all five PDFs; this archive is a source/OCR bundle, not a fully verified question bank.
