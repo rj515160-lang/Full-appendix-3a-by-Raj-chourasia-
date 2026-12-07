@@ -1,0 +1,109 @@
+[
+  {
+    "title": "Set 1 — Book Keeping & Final Accounts",
+    "basis": "June 2024 IREM Paper 4 pattern (uploaded 10-page paper)",
+    "questions": [
+      {
+        "q_en": "From a given Trial Balance, prepare the Trading Account, Profit and Loss Account and Balance Sheet after giving effect to closing stock, outstanding expenses, prepaid insurance, depreciation and interest adjustments.",
+        "q_hi": "दिए गए तलपट से अंतिम स्टॉक, बकाया व्यय, पूर्वदत्त बीमा, मूल्यह्रास तथा ब्याज संबंधी समायोजन करने के बाद व्यापार खाता, लाभ-हानि खाता एवं तुलन-पत्र तैयार कीजिए।",
+        "a_en": "Official answer format: (1) Prepare the Trading Account. Debit opening stock, net purchases, direct wages and carriage inward; credit net sales and closing stock. The balancing figure is Gross Profit/Gross Loss. (2) Transfer gross profit to the credit side of the Profit and Loss Account. Charge salaries, rent, freight outward, insurance, bad debts, printing and other indirect expenses. Provide for outstanding expenses and unpaid bills; deduct prepaid insurance from the current-year expense. Provide depreciation at the rates stated in the question. Bring interest on capital and loan to the debit side and interest on drawings to the credit side, as applicable. (3) Transfer net profit/net loss to Capital. Prepare the Balance Sheet showing fixed assets less depreciation, closing stock, debtors, bills receivable, cash/bank and other assets; show capital adjusted for drawings and profit, creditors, bills payable, loan and outstanding liabilities. The uploaded question gives the adjustment heads; the final figures must be worked from the complete trial-balance values on pages 1–3.",
+        "a_hi": "आधिकारिक उत्तर-प्रारूप: (1) व्यापार खाते के नामे पक्ष में प्रारंभिक स्टॉक, शुद्ध क्रय, प्रत्यक्ष मजदूरी तथा आवक ढुलाई और जमा पक्ष में शुद्ध बिक्री एवं अंतिम स्टॉक दर्शाएँ। अंतर सकल लाभ/हानि होगा। (2) सकल लाभ को लाभ-हानि खाते के जमा पक्ष में लें। वेतन, किराया, बाह्य ढुलाई, बीमा, अशोध्य ऋण, छपाई एवं अन्य अप्रत्यक्ष व्यय नामे करें। बकाया व्यय एवं अवैतनिक बिलों का प्रावधान करें तथा पूर्वदत्त बीमा को चालू वर्ष के व्यय से घटाएँ। प्रश्न में दी गई दरों से मूल्यह्रास लगाएँ। लागू होने पर पूँजी एवं ऋण पर ब्याज नामे तथा आहरण पर ब्याज जमा करें। (3) शुद्ध लाभ/हानि को पूँजी में समायोजित करें। तुलन-पत्र में मूल्यह्रास घटाकर स्थायी परिसंपत्तियाँ, अंतिम स्टॉक, देनदार, प्राप्य बिल, नकद/बैंक तथा अन्य परिसंपत्तियाँ दिखाएँ; पूँजी में आहरण एवं लाभ/हानि समायोजित करें और लेनदार, देय बिल, ऋण एवं बकाया देनदारियाँ दर्शाएँ। अपलोड किए गए प्रश्न में समायोजन मदें पृष्ठ 1–3 पर हैं; अंतिम संख्यात्मक परिणाम पूर्ण तलपट के आधार पर निकालें।",
+        "marks": 40
+      },
+      {
+        "q_en": "Explain the treatment of outstanding wages, outstanding salary, prepaid insurance and depreciation while preparing final accounts.",
+        "q_hi": "अंतिम खाते तैयार करते समय बकाया मजदूरी, बकाया वेतन, पूर्वदत्त बीमा तथा मूल्यह्रास का लेखांकन उपचार समझाइए।",
+        "a_en": "Outstanding wages/salary are added to the respective expense and shown as a current liability. Prepaid insurance is deducted from insurance expense and shown as a current asset. Depreciation is charged to the Profit and Loss Account and deducted from the carrying amount of the related asset in the Balance Sheet.",
+        "a_hi": "बकाया मजदूरी/वेतन को संबंधित व्यय में जोड़कर चालू देयता के रूप में दर्शाया जाता है। पूर्वदत्त बीमा को बीमा व्यय से घटाकर चालू परिसंपत्ति के रूप में दिखाया जाता है। मूल्यह्रास को लाभ-हानि खाते में नामे किया जाता है तथा तुलन-पत्र में संबंधित परिसंपत्ति के मूल्य से घटाया जाता है।",
+        "marks": 10
+      }
+    ]
+  },
+  {
+    "title": "Set 2 — Bank Reconciliation & Cash Book",
+    "basis": "Practice set aligned to the Bank Reconciliation question visible in the June 2024 Paper 4 (pages 3–5)",
+    "questions": [
+      {
+        "q_en": "Explain the procedure for reconciling the balance as per Cash Book with the balance as per Bank Statement. State the treatment of cheques issued but not presented, cheques deposited but not collected, bank charges and interest credited by the bank.",
+        "q_hi": "रोकड़ बही के शेष का बैंक विवरण के शेष से मिलान करने की प्रक्रिया समझाइए। जारी किन्तु अप्रस्तुत चेक, जमा किन्तु वसूल न हुए चेक, बैंक प्रभार तथा बैंक द्वारा जमा ब्याज का उपचार बताइए।",
+        "a_en": "A Bank Reconciliation Statement is prepared on a specified date to explain the difference between the Cash Book and Bank Statement balances. Starting with the Cash Book balance: add cheques issued but not yet presented; deduct cheques deposited but not yet collected; deduct bank charges and interest/other debits not entered in the Cash Book; add interest or direct credits by customers not yet recorded. A dishonoured cheque is reversed in the Cash Book and deducted when reconciling from the Cash Book balance. If starting with an overdraft or Bank Statement balance, the signs are reversed appropriately. After reconciliation, update the Cash Book for entries originating in the bank statement.",
+        "a_hi": "निर्धारित तिथि पर रोकड़ बही एवं बैंक विवरण के शेष में अंतर का कारण स्पष्ट करने हेतु बैंक समाधान विवरण तैयार किया जाता है। रोकड़ बही के शेष से प्रारंभ करने पर: जारी किन्तु बैंक में भुगतान हेतु प्रस्तुत न किए गए चेक जोड़ें; जमा किन्तु वसूल न हुए चेक घटाएँ; रोकड़ बही में दर्ज न किए गए बैंक प्रभार तथा अन्य नामे घटाएँ; बैंक द्वारा जमा ब्याज अथवा ग्राहक से सीधे प्राप्त जमा जोड़ें। अनादरित चेक की प्रविष्टि रोकड़ बही में उलटकर रोकड़ बही के शेष से मिलान करते समय घटाई जाती है। यदि प्रारंभ बैंक ओवरड्राफ्ट/बैंक विवरण के शेष से हो तो संकेत तदनुसार उलटेंगे। समाधान के बाद बैंक विवरण से उत्पन्न प्रविष्टियों को रोकड़ बही में दर्ज करें।",
+        "marks": 20
+      },
+      {
+        "q_en": "What is the purpose of a Bank Reconciliation Statement? Is it a substitute for maintaining a Cash Book?",
+        "q_hi": "बैंक समाधान विवरण का उद्देश्य क्या है? क्या यह रोकड़ बही रखने का विकल्प है?",
+        "a_en": "It identifies timing differences, omissions and errors between the two records and assists in detecting irregularities. It is not a substitute for the Cash Book; the Cash Book remains the primary book of account for recording cash and bank transactions.",
+        "a_hi": "यह दोनों अभिलेखों के बीच समयांतर, छूटी हुई प्रविष्टियों तथा त्रुटियों की पहचान करता है और अनियमितताओं का पता लगाने में सहायक होता है। यह रोकड़ बही का विकल्प नहीं है; नकद एवं बैंक लेन-देन दर्ज करने हेतु रोकड़ बही मूल लेखा अभिलेख बनी रहती है।",
+        "marks": 10
+      }
+    ]
+  },
+  {
+    "title": "Set 3 — Stores Accounts & Inventory Control",
+    "basis": "Practice set based on the Stores Accounts and Stores COS Procedures sections in the supplied Railway Board Question Bank",
+    "questions": [
+      {
+        "q_en": "Describe the procedure for physical verification of stores and the action to be taken when a discrepancy is noticed between ground balance and book balance.",
+        "q_hi": "भंडार के भौतिक सत्यापन की प्रक्रिया तथा वास्तविक शेष एवं लेखा शेष में अंतर पाए जाने पर की जाने वाली कार्रवाई का वर्णन कीजिए।",
+        "a_en": "Physical verification shall be conducted by the authorised stock-verification staff in accordance with the prescribed programme and instructions. The verifier shall identify the item, unit, location and custody; count or measure the stock physically; compare the result with the ledger/bin card balance; and record shortages, excesses, condition and relevant particulars in the verification report. The custodian shall furnish an explanation. The competent authority shall examine the cause, fix responsibility where warranted, arrange recovery or regularisation with proper sanction, and ensure adjustment in the stock records through prescribed documents. No adjustment shall be made merely to conceal a discrepancy.",
+        "a_hi": "भौतिक सत्यापन अधिकृत स्टॉक सत्यापन कर्मचारियों द्वारा निर्धारित कार्यक्रम एवं निर्देशों के अनुसार किया जाएगा। सत्यापक मद, इकाई, स्थान एवं अभिरक्षा की पहचान करेगा; स्टॉक की वास्तविक गणना/माप करेगा; परिणाम का लेजर/बिन कार्ड शेष से मिलान करेगा तथा कमी, अधिकता, स्थिति एवं संबंधित विवरण सत्यापन रिपोर्ट में दर्ज करेगा। भंडार अभिरक्षक से स्पष्टीकरण प्राप्त किया जाएगा। सक्षम प्राधिकारी कारण की जाँच करेगा, आवश्यकतानुसार उत्तरदायित्व निर्धारित करेगा, उचित स्वीकृति के साथ वसूली अथवा नियमितीकरण करेगा तथा निर्धारित दस्तावेजों द्वारा स्टॉक अभिलेखों में समायोजन सुनिश्चित करेगा। विसंगति छिपाने के उद्देश्य से कोई समायोजन नहीं किया जाएगा।",
+        "marks": 20
+      },
+      {
+        "q_en": "Explain ABC analysis and the purpose of inventory control.",
+        "q_hi": "ABC विश्लेषण तथा भंडार नियंत्रण के उद्देश्य समझाइए।",
+        "a_en": "ABC analysis classifies inventory according to annual consumption value: A items are few in number but account for a high value and require close control; B items receive moderate control; C items are numerous but account for a comparatively low value and may be controlled through simpler procedures. Inventory control aims to ensure availability of required materials at the right time and quantity while minimising investment, carrying cost, deterioration, obsolescence and stock-outs.",
+        "a_hi": "ABC विश्लेषण वार्षिक उपभोग मूल्य के आधार पर भंडार का वर्गीकरण करता है: A वर्ग की मदें संख्या में कम किन्तु मूल्य में अधिक होती हैं और उन पर कड़ा नियंत्रण आवश्यक है; B वर्ग पर मध्यम नियंत्रण रखा जाता है; C वर्ग की मदें संख्या में अधिक किन्तु तुलनात्मक रूप से कम मूल्य की होती हैं और सरल नियंत्रण पर्याप्त हो सकता है। भंडार नियंत्रण का उद्देश्य आवश्यक सामग्री सही समय एवं मात्रा में उपलब्ध कराना तथा निवेश, भंडारण लागत, क्षय, अप्रचलन एवं स्टॉक समाप्ति को न्यूनतम रखना है।",
+        "marks": 20
+      }
+    ]
+  },
+  {
+    "title": "Set 4 — Traffic Accounts & Revenue",
+    "basis": "Practice set based on Goods/Traffic sections in the supplied Railway Board Question Bank",
+    "questions": [
+      {
+        "q_en": "Explain the accounting and control checks to be exercised over goods traffic earnings from booking to remittance.",
+        "q_hi": "माल यातायात की बुकिंग से लेकर राशि जमा होने तक की आय पर किए जाने वाले लेखांकन एवं नियंत्रण परीक्षणों की व्याख्या कीजिए।",
+        "a_en": "The Accounts Office shall ensure that traffic transactions are supported by prescribed source documents and are correctly accounted for in the relevant systems and returns. Checks include reconciliation of Railway Receipts/invoices with traffic and accounts data; verification of freight, applicable charges, concessions and undercharges/overcharges; scrutiny of error sheets and adjustment documents; reconciliation of cash/electronic remittances with bank credits; monitoring of outstanding amounts; and timely reporting and recovery of irregular or short-realised earnings. All corrections shall be supported by an authorised record and an audit trail.",
+        "a_hi": "लेखा कार्यालय यह सुनिश्चित करेगा कि यातायात लेन-देन निर्धारित मूल दस्तावेजों से समर्थित हों तथा संबंधित प्रणालियों एवं विवरणियों में सही प्रकार से लेखांकित हों। जाँच में रेलवे रसीद/इनवॉइस का यातायात एवं लेखा आँकड़ों से मिलान; भाड़े, लागू प्रभारों, रियायतों तथा कम/अधिक वसूली का सत्यापन; त्रुटि पत्रों एवं समायोजन दस्तावेजों की जाँच; नकद/इलेक्ट्रॉनिक प्रेषण का बैंक जमा से मिलान; बकाया राशियों की निगरानी; तथा अनियमित या कम वसूल आय की समय पर रिपोर्टिंग एवं वसूली शामिल है। प्रत्येक सुधार अधिकृत अभिलेख एवं ऑडिट ट्रेल से समर्थित होगा।",
+        "marks": 20
+      },
+      {
+        "q_en": "Define demurrage and explain the basic principle for its levy.",
+        "q_hi": "डेमरेज की परिभाषा दीजिए तथा इसके अधिरोपण का मूल सिद्धांत समझाइए।",
+        "a_en": "Demurrage is a charge levied for detention of railway rolling stock beyond the prescribed free time at a terminal/siding, subject to the applicable rules, exemptions and competent-authority orders. The charge is determined with reference to the period of detention beyond admissible free time and the notified rate. The relevant placement/release times, free time, dies-non and any authorised relaxation must be verified from the prescribed records before raising the charge.",
+        "a_hi": "निर्धारित मुक्त समय से अधिक अवधि तक टर्मिनल/साइडिंग पर रेलवे रोलिंग स्टॉक रोके रखने पर, लागू नियमों, छूटों तथा सक्षम प्राधिकारी के आदेशों के अधीन, डेमरेज प्रभार लगाया जाता है। इसकी गणना अनुमत मुक्त समय से अधिक निरोध अवधि तथा अधिसूचित दर के आधार पर की जाती है। प्रभार लगाने से पूर्व निर्धारित अभिलेखों से प्लेसमेंट/रिलीज समय, मुक्त समय, डाइस-नॉन तथा किसी अधिकृत छूट का सत्यापन आवश्यक है।",
+        "marks": 10
+      }
+    ]
+  },
+  {
+    "title": "Set 5 — Establishment, Rajbhasha & Official Drafting",
+    "basis": "Practice set aligned to the Establishment/Rajbhasha/subjective syllabus described in the supplied Appendix III-A material",
+    "questions": [
+      {
+        "q_en": "Draft an official demi-official/office letter requesting a unit to furnish the pending information required for finalisation of an audit observation.",
+        "q_hi": "लेखा-परीक्षा आपत्ति के निस्तारण हेतु लंबित सूचना उपलब्ध कराने के लिए किसी इकाई को औपचारिक कार्यालय पत्र/अर्द्धशासकीय पत्र का प्रारूप तैयार कीजिए।",
+        "a_en": "Subject: Furnishing of pending information in connection with Audit Observation No. ___. Reference: this office letter No. ___ dated ___. It is observed that the information/documents called for vide the letter under reference have not yet been received. You are, therefore, requested to furnish the complete information along with supporting records by ___. The matter may be treated as MOST URGENT, as the reply is required for timely settlement of the audit observation. (Designation/Office/Date)",
+        "a_hi": "विषय: लेखा-परीक्षा आपत्ति संख्या ___ के संबंध में लंबित सूचना उपलब्ध कराना। संदर्भ: इस कार्यालय का पत्र संख्या ___ दिनांक ___। यह देखा गया है कि संदर्भित पत्र द्वारा माँगी गई सूचना/अभिलेख अभी तक प्राप्त नहीं हुए हैं। अतः अनुरोध है कि समस्त सूचना सहायक अभिलेखों सहित दिनांक ___ तक उपलब्ध कराएँ। लेखा-परीक्षा आपत्ति का समयबद्ध निस्तारण अपेक्षित होने के कारण इस मामले को अति आवश्यक समझा जाए। (पदनाम/कार्यालय/दिनांक)",
+        "marks": 10
+      },
+      {
+        "q_en": "Explain the constitutional framework for the use of Hindi as Official Language and state the broad responsibilities of an office for progressive use of Hindi.",
+        "q_hi": "राजभाषा के रूप में हिंदी के प्रयोग संबंधी संवैधानिक व्यवस्था समझाइए तथा कार्यालय में हिंदी के प्रगतिशील प्रयोग के व्यापक दायित्व बताइए।",
+        "a_en": "Article 343 of the Constitution provides that the Official Language of the Union shall be Hindi in Devanagari script, subject to the constitutional provisions and the continued use of English as provided by law. Offices shall implement the Official Languages Act and Rules, applicable orders and the annual programme. Broad responsibilities include issuing prescribed correspondence in Hindi, maintaining bilingual forms/registers where required, arranging Hindi training, conducting meetings/inspections, monitoring compliance, and submitting prescribed progress reports. The applicable language requirements depend on the region, recipient and nature of correspondence.",
+        "a_hi": "संविधान के अनुच्छेद 343 में संघ की राजभाषा देवनागरी लिपि में हिंदी निर्धारित की गई है; साथ ही संवैधानिक प्रावधानों तथा विधि द्वारा अनुमत अंग्रेजी के प्रयोग का पालन किया जाता है। कार्यालयों को राजभाषा अधिनियम एवं नियमों, लागू आदेशों तथा वार्षिक कार्यक्रम का अनुपालन करना चाहिए। व्यापक दायित्वों में निर्धारित पत्राचार हिंदी में जारी करना, जहाँ आवश्यक हो द्विभाषी प्रपत्र/रजिस्टर रखना, हिंदी प्रशिक्षण की व्यवस्था करना, बैठकें/निरीक्षण आयोजित करना, अनुपालन की निगरानी करना तथा निर्धारित प्रगति रिपोर्ट प्रस्तुत करना शामिल है। भाषा संबंधी अपेक्षाएँ क्षेत्र, पत्र-प्राप्तकर्ता एवं पत्राचार की प्रकृति पर निर्भर करती हैं।",
+        "marks": 20
+      },
+      {
+        "q_en": "State the principles of natural justice to be followed while dealing with a disciplinary case against a Railway servant.",
+        "q_hi": "रेलवे सेवक के विरुद्ध अनुशासनिक मामले में अपनाए जाने वाले प्राकृतिक न्याय के सिद्धांत बताइए।",
+        "a_en": "The proceedings shall be conducted by the competent authority under the applicable Railway Servants (Discipline and Appeal) Rules and relevant instructions. The employee shall be informed of the definite charges, given reasonable opportunity to submit a defence, allowed inspection of relied-upon documents and the prescribed opportunity to present the case. The inquiry shall be impartial; findings shall be based on evidence on record; and the competent authority shall pass a reasoned order after considering the representation and applicable rules. The procedure applicable to the particular penalty and case must be followed.",
+        "a_hi": "कार्यवाही सक्षम प्राधिकारी द्वारा लागू रेलवे सेवक (अनुशासन एवं अपील) नियमों तथा संबंधित निर्देशों के अंतर्गत की जाएगी। कर्मचारी को स्पष्ट आरोपों की सूचना दी जाएगी, बचाव प्रस्तुत करने का उचित अवसर दिया जाएगा, जिन दस्तावेजों पर भरोसा किया गया है उनका निरीक्षण तथा निर्धारित रूप से अपना पक्ष रखने का अवसर दिया जाएगा। जाँच निष्पक्ष होगी; निष्कर्ष अभिलेख पर उपलब्ध साक्ष्य पर आधारित होंगे; और सक्षम प्राधिकारी अभ्यावेदन एवं लागू नियमों पर विचार कर कारणयुक्त आदेश पारित करेगा। संबंधित दंड एवं मामले पर लागू प्रक्रिया का पालन आवश्यक है।",
+        "marks": 20
+      }
+    ]
+  }
+]
